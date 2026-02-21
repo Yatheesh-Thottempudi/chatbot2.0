@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pdf
+.streamlit/
+.ipynb_checkpoints/
+*.pyc
+venv/
+.DS_Store
+faiss_index/
